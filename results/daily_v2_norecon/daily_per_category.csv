@@ -1,0 +1,145 @@
+category,MAE,n,model,scheme,scenario
+Good,10.106440620471227,315,persistence,legacy_1999,observed
+Moderate,10.623780137963053,1334,persistence,legacy_1999,observed
+Caution,15.781889214858733,1025,persistence,legacy_1999,observed
+Unhealthy,24.921396931681272,1924,persistence,legacy_1999,observed
+Very Unhealthy,36.926633527236945,820,persistence,legacy_1999,observed
+Extremely Unhealthy,55.35768826364823,134,persistence,legacy_1999,observed
+Good,17.69742938150685,23,persistence,us_epa_2024,observed
+Moderate,10.199025066718175,1369,persistence,us_epa_2024,observed
+Unhealthy for Sensitive Groups,13.907571360372605,899,persistence,us_epa_2024,observed
+Unhealthy,22.232637276215556,1898,persistence,us_epa_2024,observed
+Very Unhealthy,33.50023676142929,1108,persistence,us_epa_2024,observed
+Hazardous,50.942763270320334,255,persistence,us_epa_2024,observed
+Good,13.115622437224772,315,seasonal_naive_7d,legacy_1999,observed
+Moderate,17.90642997797675,1334,seasonal_naive_7d,legacy_1999,observed
+Caution,25.061194050056404,1025,seasonal_naive_7d,legacy_1999,observed
+Unhealthy,38.615642750875885,1924,seasonal_naive_7d,legacy_1999,observed
+Very Unhealthy,55.52916304477095,820,seasonal_naive_7d,legacy_1999,observed
+Extremely Unhealthy,94.01339070165359,134,seasonal_naive_7d,legacy_1999,observed
+Good,17.176479488981816,23,seasonal_naive_7d,us_epa_2024,observed
+Moderate,16.484945114915437,1369,seasonal_naive_7d,us_epa_2024,observed
+Unhealthy for Sensitive Groups,21.721685691945343,899,seasonal_naive_7d,us_epa_2024,observed
+Unhealthy,35.51354358443692,1898,seasonal_naive_7d,us_epa_2024,observed
+Very Unhealthy,50.12125436970077,1108,seasonal_naive_7d,us_epa_2024,observed
+Hazardous,81.1950092963104,255,seasonal_naive_7d,us_epa_2024,observed
+Good,19.629272307493398,315,climatology,legacy_1999,observed
+Moderate,22.740890320638755,1334,climatology,legacy_1999,observed
+Caution,23.544720452849806,1025,climatology,legacy_1999,observed
+Unhealthy,35.66395632206482,1924,climatology,legacy_1999,observed
+Very Unhealthy,52.481465750207704,820,climatology,legacy_1999,observed
+Extremely Unhealthy,107.24430864435888,134,climatology,legacy_1999,observed
+Good,19.44881329205046,23,climatology,us_epa_2024,observed
+Moderate,22.57943614134167,1369,climatology,us_epa_2024,observed
+Unhealthy for Sensitive Groups,21.90816321558731,899,climatology,us_epa_2024,observed
+Unhealthy,33.47718521513569,1898,climatology,us_epa_2024,observed
+Very Unhealthy,44.16213598648559,1108,climatology,us_epa_2024,observed
+Hazardous,90.7864487864715,255,climatology,us_epa_2024,observed
+Good,20.099333928390102,315,scaled_neighbour,legacy_1999,observed
+Moderate,28.505743072494017,1334,scaled_neighbour,legacy_1999,observed
+Caution,28.255689170041837,1025,scaled_neighbour,legacy_1999,observed
+Unhealthy,34.4098372964046,1924,scaled_neighbour,legacy_1999,observed
+Very Unhealthy,49.999815625180105,820,scaled_neighbour,legacy_1999,observed
+Extremely Unhealthy,106.45162083674367,134,scaled_neighbour,legacy_1999,observed
+Good,19.845809031672545,23,scaled_neighbour,us_epa_2024,observed
+Moderate,26.594839665614828,1369,scaled_neighbour,us_epa_2024,observed
+Unhealthy for Sensitive Groups,28.74428321840813,899,scaled_neighbour,us_epa_2024,observed
+Unhealthy,31.63775219880612,1898,scaled_neighbour,us_epa_2024,observed
+Very Unhealthy,44.91363657180653,1108,scaled_neighbour,us_epa_2024,observed
+Hazardous,87.33436505998769,255,scaled_neighbour,us_epa_2024,observed
+Good,10.076112061112974,315,gbm_net,legacy_1999,observed
+Moderate,9.548081695231483,1334,gbm_net,legacy_1999,observed
+Caution,12.388465377631722,1025,gbm_net,legacy_1999,observed
+Unhealthy,22.4463068926695,1924,gbm_net,legacy_1999,observed
+Very Unhealthy,36.904839092126196,820,gbm_net,legacy_1999,observed
+Extremely Unhealthy,79.07390415364335,134,gbm_net,legacy_1999,observed
+Good,16.22574393209914,23,gbm_net,us_epa_2024,observed
+Moderate,9.479368455952258,1369,gbm_net,us_epa_2024,observed
+Unhealthy for Sensitive Groups,10.974217622428155,899,gbm_net,us_epa_2024,observed
+Unhealthy,19.323391572125935,1898,gbm_net,us_epa_2024,observed
+Very Unhealthy,32.411091749153265,1108,gbm_net,us_epa_2024,observed
+Hazardous,66.07961935385502,255,gbm_net,us_epa_2024,observed
+Good,10.23280219317238,315,gbm_net_aug,legacy_1999,observed
+Moderate,9.735201201666351,1334,gbm_net_aug,legacy_1999,observed
+Caution,12.605338044399096,1025,gbm_net_aug,legacy_1999,observed
+Unhealthy,22.931407045037023,1924,gbm_net_aug,legacy_1999,observed
+Very Unhealthy,37.55334320439402,820,gbm_net_aug,legacy_1999,observed
+Extremely Unhealthy,79.04299514464283,134,gbm_net_aug,legacy_1999,observed
+Good,14.524736864532683,23,gbm_net_aug,us_epa_2024,observed
+Moderate,9.640229466410922,1369,gbm_net_aug,us_epa_2024,observed
+Unhealthy for Sensitive Groups,11.302252194218989,899,gbm_net_aug,us_epa_2024,observed
+Unhealthy,19.787002056882304,1898,gbm_net_aug,us_epa_2024,observed
+Very Unhealthy,32.992737425929285,1108,gbm_net_aug,us_epa_2024,observed
+Hazardous,66.00839897694829,255,gbm_net_aug,us_epa_2024,observed
+Good,19.629272307493398,315,persistence,legacy_1999,outage_7d
+Moderate,22.740890320638755,1334,persistence,legacy_1999,outage_7d
+Caution,23.544720452849806,1025,persistence,legacy_1999,outage_7d
+Unhealthy,35.66395632206482,1924,persistence,legacy_1999,outage_7d
+Very Unhealthy,52.481465750207704,820,persistence,legacy_1999,outage_7d
+Extremely Unhealthy,107.24430864435888,134,persistence,legacy_1999,outage_7d
+Good,19.44881329205046,23,persistence,us_epa_2024,outage_7d
+Moderate,22.57943614134167,1369,persistence,us_epa_2024,outage_7d
+Unhealthy for Sensitive Groups,21.90816321558731,899,persistence,us_epa_2024,outage_7d
+Unhealthy,33.47718521513569,1898,persistence,us_epa_2024,outage_7d
+Very Unhealthy,44.16213598648559,1108,persistence,us_epa_2024,outage_7d
+Hazardous,90.7864487864715,255,persistence,us_epa_2024,outage_7d
+Good,19.629272307493398,315,seasonal_naive_7d,legacy_1999,outage_7d
+Moderate,22.740890320638755,1334,seasonal_naive_7d,legacy_1999,outage_7d
+Caution,23.544720452849806,1025,seasonal_naive_7d,legacy_1999,outage_7d
+Unhealthy,35.66395632206482,1924,seasonal_naive_7d,legacy_1999,outage_7d
+Very Unhealthy,52.481465750207704,820,seasonal_naive_7d,legacy_1999,outage_7d
+Extremely Unhealthy,107.24430864435888,134,seasonal_naive_7d,legacy_1999,outage_7d
+Good,19.44881329205046,23,seasonal_naive_7d,us_epa_2024,outage_7d
+Moderate,22.57943614134167,1369,seasonal_naive_7d,us_epa_2024,outage_7d
+Unhealthy for Sensitive Groups,21.90816321558731,899,seasonal_naive_7d,us_epa_2024,outage_7d
+Unhealthy,33.47718521513569,1898,seasonal_naive_7d,us_epa_2024,outage_7d
+Very Unhealthy,44.16213598648559,1108,seasonal_naive_7d,us_epa_2024,outage_7d
+Hazardous,90.7864487864715,255,seasonal_naive_7d,us_epa_2024,outage_7d
+Good,19.629272307493398,315,climatology,legacy_1999,outage_7d
+Moderate,22.740890320638755,1334,climatology,legacy_1999,outage_7d
+Caution,23.544720452849806,1025,climatology,legacy_1999,outage_7d
+Unhealthy,35.66395632206482,1924,climatology,legacy_1999,outage_7d
+Very Unhealthy,52.481465750207704,820,climatology,legacy_1999,outage_7d
+Extremely Unhealthy,107.24430864435888,134,climatology,legacy_1999,outage_7d
+Good,19.44881329205046,23,climatology,us_epa_2024,outage_7d
+Moderate,22.57943614134167,1369,climatology,us_epa_2024,outage_7d
+Unhealthy for Sensitive Groups,21.90816321558731,899,climatology,us_epa_2024,outage_7d
+Unhealthy,33.47718521513569,1898,climatology,us_epa_2024,outage_7d
+Very Unhealthy,44.16213598648559,1108,climatology,us_epa_2024,outage_7d
+Hazardous,90.7864487864715,255,climatology,us_epa_2024,outage_7d
+Good,20.590761321348857,315,scaled_neighbour,legacy_1999,outage_7d
+Moderate,28.477400421697432,1334,scaled_neighbour,legacy_1999,outage_7d
+Caution,28.033616730387365,1025,scaled_neighbour,legacy_1999,outage_7d
+Unhealthy,34.47093817336708,1924,scaled_neighbour,legacy_1999,outage_7d
+Very Unhealthy,50.13291819144509,820,scaled_neighbour,legacy_1999,outage_7d
+Extremely Unhealthy,106.45162083674367,134,scaled_neighbour,legacy_1999,outage_7d
+Good,20.825203794294417,23,scaled_neighbour,us_epa_2024,outage_7d
+Moderate,26.69693743460268,1369,scaled_neighbour,us_epa_2024,outage_7d
+Unhealthy for Sensitive Groups,28.55610055931872,899,scaled_neighbour,us_epa_2024,outage_7d
+Unhealthy,31.58655745793722,1898,scaled_neighbour,us_epa_2024,outage_7d
+Very Unhealthy,45.144198075223784,1108,scaled_neighbour,us_epa_2024,outage_7d
+Hazardous,87.19574635883546,255,scaled_neighbour,us_epa_2024,outage_7d
+Good,25.31996427945395,315,gbm_net,legacy_1999,outage_7d
+Moderate,21.26660197000027,1334,gbm_net,legacy_1999,outage_7d
+Caution,15.686905943437104,1025,gbm_net,legacy_1999,outage_7d
+Unhealthy,26.079058467533102,1924,gbm_net,legacy_1999,outage_7d
+Very Unhealthy,75.63591797166998,820,gbm_net,legacy_1999,outage_7d
+Extremely Unhealthy,166.12684081549907,134,gbm_net,legacy_1999,outage_7d
+Good,25.306499613447464,23,gbm_net,us_epa_2024,outage_7d
+Moderate,23.287901283674028,1369,gbm_net,us_epa_2024,outage_7d
+Unhealthy for Sensitive Groups,15.123714823878485,899,gbm_net,us_epa_2024,outage_7d
+Unhealthy,21.67350654526916,1898,gbm_net,us_epa_2024,outage_7d
+Very Unhealthy,57.43509132660491,1108,gbm_net,us_epa_2024,outage_7d
+Hazardous,141.36968501053502,255,gbm_net,us_epa_2024,outage_7d
+Good,17.17920391447801,315,gbm_net_aug,legacy_1999,outage_7d
+Moderate,19.645513251946713,1334,gbm_net_aug,legacy_1999,outage_7d
+Caution,19.27603761486964,1025,gbm_net_aug,legacy_1999,outage_7d
+Unhealthy,29.500542103252524,1924,gbm_net_aug,legacy_1999,outage_7d
+Very Unhealthy,48.461120323745526,820,gbm_net_aug,legacy_1999,outage_7d
+Extremely Unhealthy,112.04360235391763,134,gbm_net_aug,legacy_1999,outage_7d
+Good,16.498223302619767,23,gbm_net_aug,us_epa_2024,outage_7d
+Moderate,19.390373868735526,1369,gbm_net_aug,us_epa_2024,outage_7d
+Unhealthy for Sensitive Groups,18.701228537460295,899,gbm_net_aug,us_epa_2024,outage_7d
+Unhealthy,26.16630013593641,1898,gbm_net_aug,us_epa_2024,outage_7d
+Very Unhealthy,41.436698355480075,1108,gbm_net_aug,us_epa_2024,outage_7d
+Hazardous,92.44989019857961,255,gbm_net_aug,us_epa_2024,outage_7d

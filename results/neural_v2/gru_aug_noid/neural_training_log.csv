@@ -1,0 +1,4 @@
+model,seed,val_l1_log,epochs,sec
+gru_aug_noid,0,0.2312515676021576,45,71
+gru_aug_noid,1,0.24210207164287567,35,64
+gru_aug_noid,2,0.228942409157753,49,77

@@ -1,0 +1,142 @@
+{
+ "barc_dhaka": [
+  "darussalam_dhaka",
+  "mymensingh",
+  "gazipur"
+ ],
+ "barishal": [
+  "narayanganj",
+  "darussalam_dhaka",
+  "gazipur"
+ ],
+ "cda_agrabad": [
+  "gazipur",
+  "darussalam_dhaka",
+  "narayanganj"
+ ],
+ "cumilla": [
+  "barc_dhaka",
+  "barishal",
+  "cda_agrabad",
+  "darussalam_dhaka",
+  "doe_agargaon_dhaka",
+  "gazipur",
+  "khulna",
+  "mymensingh",
+  "narayanganj",
+  "narsingdi",
+  "rajshahi",
+  "rangpur",
+  "savar",
+  "sylhet",
+  "tv_station_ctg"
+ ],
+ "darussalam_dhaka": [
+  "gazipur",
+  "narayanganj",
+  "barishal"
+ ],
+ "doe_agargaon_dhaka": [
+  "barc_dhaka",
+  "barishal",
+  "cda_agrabad",
+  "cumilla",
+  "darussalam_dhaka",
+  "gazipur",
+  "khulna",
+  "mymensingh",
+  "narayanganj",
+  "narsingdi",
+  "rajshahi",
+  "rangpur",
+  "savar",
+  "sylhet",
+  "tv_station_ctg"
+ ],
+ "gazipur": [
+  "darussalam_dhaka",
+  "narayanganj",
+  "rangpur"
+ ],
+ "khulna": [
+  "narayanganj",
+  "barishal",
+  "darussalam_dhaka"
+ ],
+ "mymensingh": [
+  "darussalam_dhaka",
+  "barc_dhaka",
+  "rangpur"
+ ],
+ "narayanganj": [
+  "darussalam_dhaka",
+  "gazipur",
+  "barishal"
+ ],
+ "narsingdi": [
+  "barc_dhaka",
+  "barishal",
+  "cda_agrabad",
+  "cumilla",
+  "darussalam_dhaka",
+  "doe_agargaon_dhaka",
+  "gazipur",
+  "khulna",
+  "mymensingh",
+  "narayanganj",
+  "rajshahi",
+  "rangpur",
+  "savar",
+  "sylhet",
+  "tv_station_ctg"
+ ],
+ "rajshahi": [
+  "barc_dhaka",
+  "barishal",
+  "cda_agrabad",
+  "cumilla",
+  "darussalam_dhaka",
+  "doe_agargaon_dhaka",
+  "gazipur",
+  "khulna",
+  "mymensingh",
+  "narayanganj",
+  "narsingdi",
+  "rangpur",
+  "savar",
+  "sylhet",
+  "tv_station_ctg"
+ ],
+ "rangpur": [
+  "gazipur",
+  "darussalam_dhaka",
+  "mymensingh"
+ ],
+ "savar": [
+  "barc_dhaka",
+  "barishal",
+  "cda_agrabad",
+  "cumilla",
+  "darussalam_dhaka",
+  "doe_agargaon_dhaka",
+  "gazipur",
+  "khulna",
+  "mymensingh",
+  "narayanganj",
+  "narsingdi",
+  "rajshahi",
+  "rangpur",
+  "sylhet",
+  "tv_station_ctg"
+ ],
+ "sylhet": [
+  "cda_agrabad",
+  "gazipur",
+  "darussalam_dhaka"
+ ],
+ "tv_station_ctg": [
+  "rangpur",
+  "barishal",
+  "gazipur"
+ ]
+}

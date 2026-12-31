@@ -1,0 +1,10 @@
+{
+ "stations": 36,
+ "n_train": 7067,
+ "n_val_earlystop": 450,
+ "n_val_calibration": 461,
+ "n_test": 2721,
+ "natural_outage_share_test": 0.09151047409040794,
+ "daily_missing_share": 0.17762557077625568,
+ "test_unhealthy_share_legacy": 0.5347298787210585
+}

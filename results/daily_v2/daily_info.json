@@ -1,0 +1,31 @@
+{
+ "n_train": 17269,
+ "n_val_earlystop": 1938,
+ "n_val_calibration": 1533,
+ "n_cal_with_outage_copies": 6132,
+ "n_test_seen": 7080,
+ "n_test_unseen": 1119,
+ "stations_seen": [
+  "barc_dhaka",
+  "barishal",
+  "cda_agrabad",
+  "cumilla",
+  "darussalam_dhaka",
+  "gazipur",
+  "khulna",
+  "mymensingh",
+  "narayanganj",
+  "narsingdi",
+  "rangpur",
+  "savar",
+  "sylhet",
+  "tv_station_ctg"
+ ],
+ "stations_unseen": [
+  "doe_agargaon_dhaka",
+  "rajshahi"
+ ],
+ "natural_outage_share_test": 0.11257062146892656,
+ "q_pool": 0.6105413780609048,
+ "exclude_reconstructed": false
+}
